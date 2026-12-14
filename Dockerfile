@@ -1,4 +1,4 @@
-FROM docker.io/node:22-alpine
+FROM docker.io/node:26-alpine
 CMD ["/usr/local/bin/node", "index.js"]
 WORKDIR /home/node
 
